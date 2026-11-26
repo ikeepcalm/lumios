@@ -105,6 +105,7 @@ public class TelegramClient extends OkHttpTelegramClient {
                         new BotCommand("queue", translationService.getMessage("command.desc.queue", lang)),
                         new BotCommand("mixed", translationService.getMessage("command.desc.mixed", lang)),
                         new BotCommand("identity", translationService.getMessage("command.desc.identity", lang)),
+                        new BotCommand("swap", translationService.getMessage("command.desc.swap", lang)),
                         new BotCommand("repin", translationService.getMessage("command.desc.repin", lang)),
                         new BotCommand("revive", translationService.getMessage("command.desc.revive", lang)),
                         new BotCommand("app", translationService.getMessage("command.desc.app", lang)),
